@@ -32,6 +32,7 @@
 - 买家页面：`http://127.0.0.1:8000/product`
 - 卖家后台：`http://127.0.0.1:8000/admin`（初始账号 admin / admin12345，首登后请改密）
 - 仓库源代码：`https://github.com/xiaochu-dev/online-shopping-group5`
+- 全组成果物打包下载：[第五组.zip](https://github.com/xiaochu-dev/online-shopping-group5/wiki/raw/第五组.zip)（工作任务表、系统完整文件、演示视频等）
 
 ## 个人汇报
 
