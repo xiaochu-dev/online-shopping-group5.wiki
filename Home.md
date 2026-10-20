@@ -25,13 +25,14 @@
 - [[架构设计与数据库表结构]] —— 三表 DDL、FastAPI 分层、双状态机、队列递补算法、REST 接口清单
 - [[构建过程手册]] —— `build.py` 构建步骤、产物 `dist/online-shopping-group5-1.0.0.zip`、Docker 镜像构建
 - [[部署手册]] —— Python 环境、`pip install`、端口 8000、Docker 部署、评审演示动线
+- [[口令码与队列规则说明]] —— 口令码生命周期与队列递补设计（8 位 `token_hex(4)`，FR-04 待细化项落地）
 
 #### 迭代 2（Java 17 + Spring Boot 3.3.5，`iter2-java` 分支）
 
 - [[架构设计与数据库表结构-迭代2]] —— Controller-Service-Mapper-Thymeleaf 四层、四表 DDL、接口清单与实现状态
 - [[构建过程手册-迭代2]] —— JDK 17 + Maven、`mvnw clean package`、产物 `target/online-shopping-group5.jar`
 - [[部署手册-迭代2]] —— JDK 17 环境、端口 8080、常见问题、评审演示动线
-- [[口令码与队列规则说明]] —— 口令码生命周期与队列递补设计；迭代 2 为 32 位口令码（迭代 1 基线为 8 位，见文末变更记录）
+- [[口令码与队列规则说明-迭代2]] —— 32 位口令码（`TimeUtils.randomTokenCode()` + `UNIQUE` 兜底）与队列递补设计
 
 
 ## 评审报告
