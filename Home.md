@@ -19,6 +19,8 @@
 
 ### 设计与部署
 
+- [[架构设计与数据库表结构-迭代2]]、[[数据库设计-迭代2]] —— 已按当前六表、正式接口和库存状态机同步
+
 - [[设计与部署]] —— 架构设计、构建手册、部署手册、口令码规则；按迭代 1 基线版（Python）与迭代 2（Java）分列
 
 #### 迭代 2 · 账号与客户（胡成溯）
@@ -47,12 +49,23 @@
 
 ## 快速入口
 
-### 迭代 2（Java / Spring Boot，默认）
+**代码获取：当前仓库默认分支 `main` 仍为迭代1 Python版本。迭代2 Java代码和已合入的商品中心在 `iter2-java`。**
+
+- [打开Java分支](https://github.com/xiaochu-dev/online-shopping-group5/tree/iter2-java)
+- [直接下载Java分支ZIP](https://github.com/xiaochu-dev/online-shopping-group5/archive/refs/heads/iter2-java.zip)（网页下载前也可先切换分支再点 Code → Download ZIP）
+
+```powershell
+git clone -b iter2-java https://github.com/xiaochu-dev/online-shopping-group5.git
+cd online-shopping-group5
+```
+
+
+### 迭代 2（Java / Spring Boot，iter2-java分支）
 
 - 买家门户入口：`http://localhost:8080/buyer/register`（注册）/ `http://localhost:8080/buyer/login`（登录）
 - 卖家登录：`http://localhost:8080/login`（初始账号 admin / admin12345，首登后请改密）
 - 卖家后台：`http://localhost:8080/admin`
-- 基座自检：`http://localhost:8080/admin/diagnostics`（实时查看四张表的结构与行数）
+- 基座自检：`http://localhost:8080/admin/diagnostics`（查看数据源及页面实际列出的表结构与行数）
 - 启动方式：双击仓库根目录 `run.bat`，或执行 `mvnw.cmd spring-boot:run`
 
 ### 迭代 1（Python / FastAPI 原型，保留对照）
@@ -60,7 +73,7 @@
 - 买家页面：`http://127.0.0.1:8000/product`
 - 卖家后台：`http://127.0.0.1:8000/admin`
 
-- 仓库源代码：`https://github.com/xiaochu-dev/online-shopping-group5`
+- 当前Java源代码：[iter2-java](https://github.com/xiaochu-dev/online-shopping-group5/tree/iter2-java)；默认main保留Python版。
 
 ## 个人汇报
 
