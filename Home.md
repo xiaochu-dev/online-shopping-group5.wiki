@@ -15,24 +15,7 @@
 
 ### 设计与部署
 
-#### 迭代 1 基线版（Python 3.12 + FastAPI，`baseline-v1.0`）—— 第 1 次成果验收的交付对象
-
-- [[架构设计与数据库表结构]] —— 三表 DDL、FastAPI 分层、双状态机、队列递补算法、REST 接口清单
-- [[构建过程手册]] —— `build.py` 构建步骤、产物 `dist/online-shopping-group5-1.0.0.zip`、Docker 镜像构建
-- [[部署手册]] —— Python 环境、`pip install`、端口 8000、Docker 部署、评审演示动线
-- [[口令码与队列规则说明]] —— 口令码生命周期与队列递补设计（8 位 `token_hex(4)`，FR-04 待细化项落地）
-
-#### 迭代 2（Java 17 + Spring Boot 3.3.5，`iter2-java` 分支）
-
-- [[架构设计与数据库表结构-迭代2]] —— Controller-Service-Mapper-Thymeleaf 四层、四表 DDL、接口清单与实现状态
-- [[构建过程手册-迭代2]] —— JDK 17 + Maven、`mvnw clean package`、产物 `target/online-shopping-group5.jar`
-- [[部署手册-迭代2]] —— JDK 17 环境、端口 8080、常见问题、评审演示动线
-- [[口令码与队列规则说明-迭代2]] —— 32 位口令码（`TimeUtils.randomTokenCode()` + `UNIQUE` 兜底）与队列递补设计
-
-#### 迭代 2 · 账号与客户（胡成溯）
-
-- [[账号与客户模块-迭代2]] —— 买家账号（注册/登录/会话）、客户管理、两套登录态隔离、跨模块出口
-- [契约-账号与客户-迭代2](https://github.com/xiaochu-dev/online-shopping-group5/blob/iter2-java/docs/契约-账号与客户-迭代2.md) —— 8 条路由的参数与模型属性、错误提示口径、8 项联调清单
+- [[设计与部署]] —— 架构设计、构建手册、部署手册、口令码规则；按迭代 1 基线版（Python）与迭代 2（Java）分列
 
 
 ## 评审报告
