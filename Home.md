@@ -4,11 +4,6 @@
 >   
 > 组长：胡成溯 ｜ 组员：黄程宇、周到（产品经理）｜ 开发方式：Scrum，两周一个迭代，共 7 次评审
 
-## 项目简介
-
-基于统一基线需求的「单商品售卖」在线购物系统：卖家登录后台发布商品，买家免注册提交购买意向，系统按先到先得排队、口令码撤销、进入交易自动冻结、交易结果由卖家标记。本学期在此基线上按迭代逐步升级为多商品、多用户、在线支付的完整系统。
-
-**当前进度（第 2 次迭代，2026-10-09 ~ 10-22）**：按课程要求将系统由 Python/FastAPI 迁移至 **Java 17 + Spring Boot 3 + MyBatis-Plus + Thymeleaf + SQLite**，数据库设计、页面结构与业务规则沿用迭代 1 并做功能增强——商品由「单件在售」升级为**多商品**，新增分类字典与分类筛选、关键词搜索、商品上下架状态流转、意向提交即入队与口令码撤销。迭代 1 的 Python 版本保留在仓库 `main` 分支，作为原型参考；迭代 2 的代码在 `iter2-java` 分支。
 
 ## 文档导航
 
@@ -34,6 +29,11 @@
 - [[部署手册-迭代2]] —— JDK 17 环境、端口 8080、常见问题、评审演示动线
 - [[口令码与队列规则说明-迭代2]] —— 32 位口令码（`TimeUtils.randomTokenCode()` + `UNIQUE` 兜底）与队列递补设计
 
+#### 迭代 2 · 账号与客户（胡成溯）
+
+- [[账号与客户模块-迭代2]] —— 买家账号（注册/登录/会话）、客户管理、两套登录态隔离、跨模块出口
+- [契约-账号与客户-迭代2](https://github.com/xiaochu-dev/online-shopping-group5/blob/iter2-java/docs/契约-账号与客户-迭代2.md) —— 8 条路由的参数与模型属性、错误提示口径、8 项联调清单
+
 
 ## 评审报告
 
@@ -49,6 +49,7 @@
 
 ### 迭代 2（Java / Spring Boot，默认）
 
+- 买家门户入口：`http://localhost:8080/buyer/register`（注册）/ `http://localhost:8080/buyer/login`（登录）
 - 卖家登录：`http://localhost:8080/login`（初始账号 admin / admin12345，首登后请改密）
 - 卖家后台：`http://localhost:8080/admin`
 - 基座自检：`http://localhost:8080/admin/diagnostics`（实时查看四张表的结构与行数）
@@ -63,5 +64,5 @@
 
 ## 个人汇报
 
-- [胡成溯：第2次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第2次个人汇报) —— 平台基座与账号（T2-01~T2-06）
+- [胡成溯：第2次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第2次个人汇报) —— 账号与客户模块（T2-01~T2-07，13 点）
 - [黄程宇：第1次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第1次个人汇报) —— 商品发布、图片校验、买家提交
