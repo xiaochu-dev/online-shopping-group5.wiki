@@ -28,7 +28,7 @@
 
 #### 迭代 2 · 商品中心（黄程宇）
 
-- [[商品中心模块-迭代2]] —— T2-08～T2-12：两级分类、多商品发布、库存与上下架、9图、富文本；[PR #1](https://github.com/xiaochu-dev/online-shopping-group5/pull/1)已交付待合入
+- [[商品中心模块-迭代2]] —— T2-08～T2-12：两级分类、多商品发布、库存与上下架、9图、富文本；[PR #1](https://github.com/xiaochu-dev/online-shopping-group5/pull/1)已合入iter2-java
 - [[商品中心测试记录-迭代2]] —— 全量83项通过，含16项新增测试与真实页面验证
 
 #### 迭代 2 · 买家门户与交易（周到）
