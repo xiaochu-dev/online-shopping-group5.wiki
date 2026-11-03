@@ -78,6 +78,7 @@ cd online-shopping-group5
 
 ## 个人汇报
 
+- [胡成溯：第3次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第3次个人汇报) —— 成果验收收口 + 账号接口测试 + 权限回归（27 用例）
 - [胡成溯：第2次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第2次个人汇报) —— 账号与客户模块（T2-01~T2-07，13 点）
 - [周到：第2次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到-第2次个人汇报) —— 买家门户与交易推进（T2-13~T2-18，15 点）
 - [黄程宇：第1次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第1次个人汇报) —— 商品发布、图片校验、买家提交
