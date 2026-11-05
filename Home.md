@@ -78,6 +78,8 @@ cd online-shopping-group5
 
 ## 个人汇报
 
+- [黄程宇：第3次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第3次个人汇报) —— 商品图片性能优化：发现问题、解决方法与实测效果
+
 - [周到：第3次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到-第3次个人汇报) —— 门户交易接口测试（6 用例）+ 商品图片演示
 - [胡成溯：第3次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第3次个人汇报) —— 成果验收收口 + 接口测试(14) + 权限回归(13)，并修复 7 项交付问题（全量 129 项通过）
 - [胡成溯：第2次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第2次个人汇报) —— 账号与客户模块（T2-01~T2-07，13 点）
