@@ -78,6 +78,7 @@ cd online-shopping-group5
 
 ## 个人汇报
 
+- [周到：第4次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到-第4次个人汇报) —— 订单五态状态机与下单链路（B.1、B.2.3）：42 例用例 + 27 项真机验收
 - [黄程宇：第3次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第3次个人汇报) —— 商品图片性能优化：发现问题、解决方法与实测效果
 
 - [周到：第3次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到-第3次个人汇报) —— 门户交易接口测试（6 用例）+ 商品图片演示
