@@ -77,6 +77,7 @@ cd online-shopping-group5
 - 当前Java源代码：[iter2-java](https://github.com/xiaochu-dev/online-shopping-group5/tree/iter2-java)；默认main保留Python版。
 
 ## 个人汇报
+- [胡成溯：第4次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第4次个人汇报) —— 挑战需求 B：购物车管理 + 多件结算 + 转收藏（B.2.2~B.2.4），10 个业务文件 / 21 项测试
 
 - [周到：第4次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到-第4次个人汇报) —— 订单五态状态机与下单链路（B.1、B.2.3）：42 例用例 + 27 项真机验收
 - [黄程宇：第3次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第3次个人汇报) —— 商品图片性能优化：发现问题、解决方法与实测效果
