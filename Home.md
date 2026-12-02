@@ -51,6 +51,8 @@
 
 ## 快速入口
 
+- 迭代 5 的源码下载和 8080 启动说明见 [[迭代5成果物]]。
+
 **代码获取：当前仓库默认分支 `main` 仍为迭代1 Python版本。迭代2 Java代码和已合入的商品中心在 `iter2-java`。**
 
 - [打开Java分支](https://github.com/xiaochu-dev/online-shopping-group5/tree/iter2-java)
