@@ -81,6 +81,8 @@ cd online-shopping-group5
 ## 个人汇报
 - [周到：第5次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到-第5次个人汇报) —— 挑战需求 C 的 C.1 支付升级：订单八态、四渠道支付、超时取消与取消退款（本人 31 项 + 全量 203 项）
 
+- [胡成溯：第5次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第5次个人汇报) —— C.2 配送升级、源码配置管理与联调收获
+
 - [黄程宇：第4次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第4次个人汇报) —— 商品收藏、购物车转收藏与库存处理
 
 - [胡成溯：第4次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第4次个人汇报) —— 挑战需求 B：购物车管理 + 多件结算 + 转收藏（B.2.2~B.2.4），10 个业务文件 / 21 项测试
