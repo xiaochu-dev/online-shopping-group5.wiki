@@ -83,6 +83,8 @@ cd online-shopping-group5
 
 - [胡成溯：第5次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第5次个人汇报) —— C.2 配送升级、源码配置管理与联调收获
 
+- [黄程宇：第5次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第5次个人汇报) —— C.3 售后申请、协商与结果登记
+
 - [黄程宇：第4次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第4次个人汇报) —— 商品收藏、购物车转收藏与库存处理
 
 - [胡成溯：第4次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第4次个人汇报) —— 挑战需求 B：购物车管理 + 多件结算 + 转收藏（B.2.2~B.2.4），10 个业务文件 / 21 项测试
