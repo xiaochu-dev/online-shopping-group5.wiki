@@ -4,7 +4,6 @@
 >   
 > 组长：胡成溯 ｜ 组员：黄程宇、周到（产品经理）｜ 开发方式：Scrum，两周一个迭代，共 7 次评审
 
-
 ## 文档导航
 
 ### 需求基线
@@ -38,7 +37,6 @@
 - [[买家门户与交易模块-迭代2]] —— 商品浏览（两级筛选/搜索/详情）、下单与排队、我的订单、卖家交易确认、`intent` 表结构；含路由表、状态机、A 口径落地对照与提示语口径
 - [[买家门户与交易测试记录-迭代2]] —— T2-13～T2-18 共 26 条用例逐条实测、全量 83 项总览、11 张真实页面截图
 
-
 ## 评审报告
 
 - [[阶段性评审]] —— 历次阶段性评审报告汇总（第 1 ~ 5 次）
@@ -62,7 +60,6 @@ git clone -b iter2-java https://github.com/xiaochu-dev/online-shopping-group5.gi
 cd online-shopping-group5
 ```
 
-
 ### 迭代 2（Java / Spring Boot，iter2-java分支）
 
 - 买家门户入口：`http://localhost:8080/buyer/register`（注册）/ `http://localhost:8080/buyer/login`（登录）
@@ -81,7 +78,6 @@ cd online-shopping-group5
 ## 个人汇报
 
 - [周到个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到个人汇报) —— 周到各次个人汇报汇总（第 2 ~ 6 次）
-- [周到：第5次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到-第5次个人汇报) —— 挑战需求 C 的 C.1 支付升级：订单八态、四渠道支付、超时取消与取消退款（本人 31 项 + 全量 203 项）
 
 - [胡成溯：第5次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第5次个人汇报) —— C.2 配送升级、源码配置管理与联调收获
 
@@ -91,12 +87,9 @@ cd online-shopping-group5
 
 - [胡成溯：第4次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第4次个人汇报) —— 挑战需求 B：购物车管理 + 多件结算 + 转收藏（B.2.2~B.2.4），10 个业务文件 / 21 项测试
 
-- [周到：第4次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到-第4次个人汇报) —— 订单五态状态机与下单链路（B.1、B.2.3）：42 例用例 + 27 项真机验收
 - [黄程宇：第3次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第3次个人汇报) —— 商品图片性能优化：发现问题、解决方法与实测效果
 
-- [周到：第3次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到-第3次个人汇报) —— 门户交易接口测试（6 用例）+ 商品图片演示
 - [胡成溯：第3次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第3次个人汇报) —— 成果验收收口 + 接口测试(14) + 权限回归(13)，并修复 7 项交付问题（全量 129 项通过）
 - [胡成溯：第2次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第2次个人汇报) —— 账号与客户模块（T2-01~T2-07，13 点）
-- [周到：第2次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到-第2次个人汇报) —— 买家门户与交易推进（T2-13~T2-18，15 点）
 - [黄程宇：第1次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第1次个人汇报) —— 商品发布、图片校验、买家提交
 - [黄程宇：第2次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第2次个人汇报) —— 商品中心（T2-08～T2-12，14点）：分类、库存、多图与富文本
