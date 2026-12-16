@@ -79,17 +79,13 @@ cd online-shopping-group5
 
 - [周到个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到个人汇报) —— 周到各次个人汇报汇总（第 2 ~ 6 次）
 
-- [胡成溯：第5次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第5次个人汇报) —— C.2 配送升级、源码配置管理与联调收获
+- [胡成溯个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯个人汇报) —— 胡成溯各次个人汇报汇总（第 2 ~ 6 次）
 
 - [黄程宇：第5次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第5次个人汇报) —— C.3 售后申请、协商与结果登记
 
 - [黄程宇：第4次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第4次个人汇报) —— 商品收藏、购物车转收藏与库存处理
 
-- [胡成溯：第4次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第4次个人汇报) —— 挑战需求 B：购物车管理 + 多件结算 + 转收藏（B.2.2~B.2.4），10 个业务文件 / 21 项测试
-
 - [黄程宇：第3次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第3次个人汇报) —— 商品图片性能优化：发现问题、解决方法与实测效果
 
-- [胡成溯：第3次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第3次个人汇报) —— 成果验收收口 + 接口测试(14) + 权限回归(13)，并修复 7 项交付问题（全量 129 项通过）
-- [胡成溯：第2次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第2次个人汇报) —— 账号与客户模块（T2-01~T2-07，13 点）
 - [黄程宇：第1次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第1次个人汇报) —— 商品发布、图片校验、买家提交
 - [黄程宇：第2次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第2次个人汇报) —— 商品中心（T2-08～T2-12，14点）：分类、库存、多图与富文本
