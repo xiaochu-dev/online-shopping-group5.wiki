@@ -79,6 +79,8 @@ cd online-shopping-group5
 - 当前Java源代码：[iter2-java](https://github.com/xiaochu-dev/online-shopping-group5/tree/iter2-java)；默认main保留Python版。
 
 ## 个人汇报
+
+- [周到个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到个人汇报) —— 周到各次个人汇报汇总（第 2 ~ 6 次）
 - [周到：第5次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/周到-第5次个人汇报) —— 挑战需求 C 的 C.1 支付升级：订单八态、四渠道支付、超时取消与取消退款（本人 31 项 + 全量 203 项）
 
 - [胡成溯：第5次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯-第5次个人汇报) —— C.2 配送升级、源码配置管理与联调收获
