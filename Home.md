@@ -81,6 +81,8 @@ cd online-shopping-group5
 
 - [胡成溯个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/胡成溯个人汇报) —— 胡成溯各次个人汇报汇总（第 2 ~ 6 次）
 
+- [黄程宇：第6次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第6次个人汇报) —— Agent+ 在售商品查询与智能体购物车
+
 - [黄程宇：第5次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第5次个人汇报) —— C.3 售后申请、协商与结果登记
 
 - [黄程宇：第4次个人汇报](https://github.com/xiaochu-dev/online-shopping-group5/wiki/黄程宇-第4次个人汇报) —— 商品收藏、购物车转收藏与库存处理
